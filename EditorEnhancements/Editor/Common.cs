@@ -1,4 +1,4 @@
-/*
+﻿/*
  * Copyright (c) 2016 Tenebrous
  * 
  * Permission is hereby granted, free of charge, to any person obtaining a copy
@@ -283,7 +283,8 @@ namespace Tenebrous.EditorEnhancements
 		{
 			get
 			{
-				_hierarchyWindow = _hierarchyWindow 
+				_hierarchyWindow = _hierarchyWindow
+								?? GetWindowByName( "Unity.Hierarchy.Editor.HierarchyWindow" )
 								?? GetWindowByName( "UnityEditor.HierarchyWindow" )
 								?? GetWindowByName( "UnityEditor.SceneHierarchyWindow" );
 
